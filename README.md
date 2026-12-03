@@ -1,5 +1,5 @@
-# decouverte-github
-Mon premier dépôt GitHub
+# premiere decouverte-github
+Mon tout premier dépôt GitHub
 
 # Ceci est un dépôt pour tester Git/Github
 Je découvre au passage le format `Markdown` qui est souvent utilisé pour rédiger un Readme.
